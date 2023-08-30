@@ -1,0 +1,3 @@
+# Welcome to the onlychads2023 wiki!
+
+Introducing "OnlyChads" – the cryptocurrency that defines the alpha way of investing. Like a roster of true OnlyChads, this experience exudes exclusivity, gains, and wallet wizardry. With OnlyChads, each transaction asserts dominance, and our blockchain stands as solid as the unwavering confidence of an OnlyChad. Prepare for a journey to financial supremacy, as OnlyChads leads your portfolio to gains that'll make every wallet envious. 🚀💰
